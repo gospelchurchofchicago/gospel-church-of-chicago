@@ -68,6 +68,13 @@ var SITE = {
   englishSermonId:   "EOBo6xM1J9g",
   youtubeChannelUrl: "https://www.youtube.com/@gospelchurchofchicago3850",
 
+  // This week's English Ministry live stream. The page
+  // gospelchurchofchicago.org/live, the "Watch EM Live" button, and the QR
+  // code all send people here. Each week, paste in the link to that
+  // Sunday's YouTube stream. Leave it as "" and the live page shows the
+  // church's YouTube channel instead.
+  emLiveUrl:      "https://youtube.com/live/IuTRAxfj6Os",
+
   // Give page. The website never handles money itself -- these only send
   // people to where the giving happens.
   //
