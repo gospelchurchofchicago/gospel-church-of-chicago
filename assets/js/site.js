@@ -77,7 +77,7 @@ var SITE = {
   // code all send people here. Each week, paste in the link to that
   // Sunday's YouTube stream. Leave it as "" and the live page shows the
   // church's YouTube channel instead.
-  emLiveUrl:      "https://youtube.com/live/IuTRAxfj6Os",
+  emLiveUrl:      "https://youtube.com/live/sF-dHT525tA",
 
   // Give page. The website never handles money itself -- these only send
   // people to where the giving happens.
