@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watch EM Live | Gospel Church of Chicago</title>
+<meta name="description" content="Watch the English Ministry service at Gospel Church of Chicago live on YouTube, Sundays at 10:00 AM.">
+<link rel="canonical" href="https://gospelchurchofchicago.org/live.html">
+<meta property="og:title" content="Watch EM Live | Gospel Church of Chicago">
+<meta property="og:description" content="Watch the English Ministry service at Gospel Church of Chicago live on YouTube, Sundays at 10:00 AM.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script defer src="assets/js/events.js"></script>
+<script defer src="assets/js/site.js"></script>
+<script>
+  // Send people straight to this week's stream, set in site.js as emLiveUrl.
+  // If no stream is set, they stay on this page and see the button below.
+  document.addEventListener("DOMContentLoaded", function () {
+    if (window.SITE && SITE.emLiveUrl) window.location.replace(SITE.emLiveUrl);
+  });
+</script>
+</head>
+<body data-page="live.html">
+
+<header class="header" id="site-header">
+  <noscript>
+    <div class="container">
+      <p><strong>Gospel Church of Chicago</strong> &mdash;
+        <a href="index.html">Home</a> &middot;
+        <a href="visit.html">Visit</a> &middot;
+        <a href="sermons.html">Sermons</a> &middot;
+        <a href="give.html">Give</a> &middot;
+        <a href="contact.html">Contact</a> &middot;
+        <a href="ko/index.html" lang="ko">&#54620;&#44397;&#50612;</a></p>
+    </div>
+  </noscript>
+</header>
+
+<main id="main">
+<section class="section" style="padding-block: clamp(4rem, 12vw, 8rem);">
+  <div class="container section__head section__head--center" style="margin-bottom:0;">
+    <p class="eyebrow">English Ministry</p>
+    <h1>Watch EM Live</h1>
+    <p class="lede">The English service is streamed live on YouTube every Sunday at <span data-site="serviceTime"></span>. You should be taken there in a moment. If not, use the button below.</p>
+    <p class="hero__actions" style="margin-top:2rem;">
+      <a class="btn btn--lg" data-site-href="emLiveUrl" href="https://www.youtube.com/@gospelchurchofchicago3850">Watch on YouTube</a>
+      <a class="btn btn--lg btn--outline" href="sermons.html">Past sermons</a>
+    </p>
+  </div>
+</section>
+</main>
+
+<footer class="footer" id="site-footer">
+  <noscript>
+    <div class="container">
+      <p>Gospel Church of Chicago &middot; Des Plaines, Illinois</p>
+    </div>
+  </noscript>
+</footer>
+
+</body>
+</html>

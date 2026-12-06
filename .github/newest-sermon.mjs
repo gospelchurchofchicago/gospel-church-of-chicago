@@ -144,7 +144,8 @@ try {
   // The channel carries the Wednesday and Friday services too. Only the
   // Sunday one belongs on the front of the website, and the church titles
   // every one of them with the Korean for "Sunday service".
-  entries = await newestVideos(feedUrl, (title) => title.includes(SUNDAY));
+  // Some weeks it is written with a space, 주일 예배, so spaces are ignored.
+  entries = await newestVideos(feedUrl, (title) => title.replace(/\s+/g, "").includes(SUNDAY));
 } catch (error) {
   console.error(
     `Could not read the church's YouTube channel: ${error.message}\n` +

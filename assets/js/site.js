@@ -33,9 +33,9 @@ var SITE = {
   eveningTime:    "8:00 PM",      // Wednesday night and Friday services
   eveningTimeKo:  "저녁 8시",
 
-  // Zoom. Shown on the home page and the Events page.
-  zoomSundayUrl:      "https://us06web.zoom.us/j/83069811285",   // English service
-  zoomSundayPasscode: "123",
+  // Zoom, for the early morning service. Shown on the home page and the
+  // Events page. (The English service is streamed on YouTube instead -- see
+  // emLiveUrl below.)
   zoomMorningUrl:     "https://us06web.zoom.us/j/84685092761?pwd=7qxwTDLDkTqaRitOuuumU2jlLmVA2O.1",
 
   /* --- Where to find us ------------------------------------------------ */
@@ -67,6 +67,17 @@ var SITE = {
   englishPlaylistId: "PLXgMhGQD-cqI",
   englishSermonId:   "EOBo6xM1J9g",
   youtubeChannelUrl: "https://www.youtube.com/@gospelchurchofchicago3850",
+
+  // The channel's Live tab, where every streamed service is kept, Sunday and
+  // Wednesday alike. The Wednesday button on the Sermons page opens it.
+  youtubeLiveUrl:    "https://www.youtube.com/@gospelchurchofchicago3850/streams",
+
+  // This week's English Ministry live stream. The page
+  // gospelchurchofchicago.org/live, the "Watch EM Live" button, and the QR
+  // code all send people here. Each week, paste in the link to that
+  // Sunday's YouTube stream. Leave it as "" and the live page shows the
+  // church's YouTube channel instead.
+  emLiveUrl:      "https://youtube.com/live/IuTRAxfj6Os",
 
   // Give page. The website never handles money itself -- these only send
   // people to where the giving happens.

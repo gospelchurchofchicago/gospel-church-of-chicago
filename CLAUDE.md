@@ -236,9 +236,15 @@ A few sentences also say the Sunday time in words — the Visit and About
 pages, and Rev. Lee's greeting on the Korean home page. Search for them
 when the Sunday time changes.
 
-**"Change a Zoom link."** Also one line in `site.js` — `zoomSundayUrl`,
-`zoomSundayPasscode` or `zoomMorningUrl`. They appear on the home page and
-the Events page.
+**"Change a Zoom link."** Also one line in `site.js` — `zoomMorningUrl`,
+for the early morning service. It appears on the home page and the Events
+page. The English service is not on Zoom; it streams on YouTube.
+
+**"Update this week's EM live stream."** One line in `site.js` —
+`emLiveUrl`, the link to that Sunday's English Ministry stream on YouTube.
+The page `live.html` (gospelchurchofchicago.org/live), the "Watch EM Live"
+button and the printed QR code all send people there, so the QR code never
+changes.
 
 **"The sermon on the site is old."** The Sermons page has two players: the
 Sunday sermon (`latestSermonId`) and the English Ministry sermon
