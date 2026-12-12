@@ -246,6 +246,12 @@ The page `live.html` (gospelchurchofchicago.org/live), the "Watch EM Live"
 button and the printed QR code all send people there, so the QR code never
 changes.
 
+**Past EM sermons.** The page `em-sermons.html`
+(gospelchurchofchicago.org/em-sermons) sends people straight to the English
+Ministry playlist, using `englishPlaylistId` in `site.js`. It is the short
+link printed in the EM bulletin, so keep the filename as it is. Like
+`live.html`, it is English only and not in `BOTH_LANGUAGES`.
+
 **"The sermon on the site is old."** The Sermons page has two players: the
 Sunday sermon (`latestSermonId`) and the English Ministry sermon
 (`englishSermonId`, from the playlist in `englishPlaylistId`). The weekly job
