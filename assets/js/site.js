@@ -65,7 +65,7 @@ var SITE = {
   // The English Ministry's own playlist, and the newest sermon in it. The
   // weekly job keeps englishSermonId current, just as it does latestSermonId.
   englishPlaylistId: "PLXgMhGQD-cqI",
-  englishSermonId:   "IuTRAxfj6Os",
+  englishSermonId:   "sF-dHT525tA",
   youtubeChannelUrl: "https://www.youtube.com/@gospelchurchofchicago3850",
 
   // The channel's Live tab, where every streamed service is kept, Sunday and
