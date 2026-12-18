@@ -118,8 +118,27 @@ async function willPlayOffYouTube(id) {
   }
 }
 
+// A live stream scheduled for next Sunday shows up in the listings days
+// before it happens -- the church sets it up on Monday. Until it has
+// actually streamed, its watch page says "isUpcoming":true, and it must
+// not go on the website in place of last Sunday's sermon.
+async function hasHappened(id) {
+  try {
+    const response = await fetch("https://www.youtube.com/watch?v=" + id);
+    if (!response.ok) return true; // cannot tell; the embed check still runs
+    const page = await response.text();
+    return !page.includes('"isUpcoming":true');
+  } catch {
+    return true;
+  }
+}
+
 async function firstPlayable(entries) {
   for (const entry of entries.slice(0, HOW_MANY_TO_TRY)) {
+    if (!(await hasHappened(entry.id))) {
+      console.log(`${entry.id} is scheduled but has not streamed yet; skipping.`);
+      continue;
+    }
     if (await willPlayOffYouTube(entry.id)) return entry.id;
     console.log(`${entry.id} is not allowed to play on other websites; skipping.`);
   }
