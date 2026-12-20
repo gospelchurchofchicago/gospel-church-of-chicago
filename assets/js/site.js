@@ -60,12 +60,12 @@ var SITE = {
   //
   // To change which sermon plays, replace the code below. Leave it as ""
   // and the page shows only the button.
-  latestSermonId: "Ev-JWH7c6lM",
+  latestSermonId: "7i2Cmtkq1Pc",
 
   // The English Ministry's own playlist, and the newest sermon in it. The
   // weekly job keeps englishSermonId current, just as it does latestSermonId.
   englishPlaylistId: "PLXgMhGQD-cqI",
-  englishSermonId:   "sF-dHT525tA",
+  englishSermonId:   "_kqh05vrDiU",
   youtubeChannelUrl: "https://www.youtube.com/@gospelchurchofchicago3850",
 
   // The channel's Live tab, where every streamed service is kept, Sunday and
